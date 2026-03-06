@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="mahout-math-0.9">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/lib/mahout-math-0.9.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
